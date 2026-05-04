@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../../styles.css" />
+    <title>Our Services</title>
+    <style>
+        .services {
+            max-width: var(--max-width);
+            margin: auto;
+            padding: 2rem 1rem;
+            padding-top: 150px;
+        }
+
+        .services h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .services > p {
+            text-align: center;
+            color: var(--text-dark);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .services__container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .service-card {
+            display: flex;
+            flex-direction: column;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            background-color: var(--white);
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+        }
+
+        .service-card__image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            object-position: center;
+            transition: transform 0.3s ease;
+        }
+
+        @media (min-width: 768px) {
+            .service-card__image {
+                height: 260px;
+            }
+        }
+
+        .service-card:hover .service-card__image {
+            transform: scale(1.05);
+        }
+
+        .service-card__content {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .service-card__content i {
+            font-size: 2rem;
+            color: var(--primary-color);
+        }
+
+        .service-card__content h3 {
+            font-size: 1.5rem;
+            color: var(--text-dark);
+            margin: 0;
+            font-weight: 700;
+        }
+
+        .service-card__content p {
+            color: var(--text-dark);
+            line-height: 1.75;
+            font-size: 0.95rem;
+            margin: 0;
+            flex: 1;
+        }
+
+        .service-card__content .whatsapp-btn {
+            align-self: flex-start;
+            background-color: #25D366;
+            color: var(--white);
+            border: none;
+            padding: 0.8rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+
+        .service-card__content .whatsapp-btn:hover {
+            background-color: #128C7E;
+            transform: translateY(-2px);
+        }
+
+        .service-card__content .whatsapp-btn i {
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+    </style>
+        <style>
+            /* Ensure WhatsApp button sits above mobile nav on mobile */
+            @media (max-width: 768px) {
+                .service-card__content .whatsapp-btn {
+                    margin-bottom: 80px !important;
+                }
+            }
+        </style>
+</head>
+<body>
+    <nav>
+      <div class="nav__header">
+        <div class="nav__logo">
+          <!-- <a href="../../index.html"> -->
+            <img src="../../assets/logo-white.png" alt="logo" class="logo-white" />
+            <img src="../../assets/logo-black.PNG" alt="logo" class="logo-dark" />
+          </a>
+        </div>
+        <div class="nav__menu__btn" id="menu-btn">
+          <i class="ri-menu-4-line"></i>
+        </div>
+      </div>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../../index.html">HOME</a></li>
+        <li class="dropdown">
+          <a href="#">SERVICE <i class="ri-arrow-down-s-line"></i></a>
+          <ul class="dropdown-menu">
+            <li class="dropdown-submenu">
+              <a href="services.html">Consultancy <i class="ri-arrow-right-s-line"></i></a>
+              <ul class="dropdown-submenu-menu">
+                <li><a href="#">One Health</a></li>
+              </ul>
+            </li>
+            <li class="dropdown-submenu">
+              <a href="services.html">Animal Health <i class="ri-arrow-right-s-line"></i></a>
+              <ul class="dropdown-submenu-menu">
+                <li><a href="services.html#disease-control">Disease Control</a></li>
+                <li><a href="services.html#Animal Surgery">Animal Surgery</a></li>
+                <li><a href="services.html#livestock-treatment">Livestock Treatment &amp; Diagnotics  </a></li>
+                <li><a href="services.html#animal-insurance">Animal Insurance &amp; Subscription</a></li>
+              </ul>
+            </li>
+            <li class="dropdown-submenu">
+              <a href="#">Colaborations <i class="ri-arrow-right-s-line"></i></a>
+              <ul class="dropdown-submenu-menu">
+                <li><a href="#">  Government</a></li>
+                <li><a href="#">Phamarceuticals</a></li>
+                <li><a href="#">Institutions</a></li>
+              </ul>
+            </li>
+            <li class="dropdown-submenu">
+              <a href="#">Products <i class="ri-arrow-right-s-line"></i></a>
+              <ul class="dropdown-submenu-menu">
+                <li><a href="#">Rapid Test Kits</a></li>
+                <li><a href="#">Vet Packs</a></li>
+                <li><a href="#">Bags</a></li>
+                <li><a href="#">RFID Tags</a></li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+        <li><a href="appointment.html">APPOINTMENT BOOKING</a></li>
+        <li><a href="https://wa.me/+254726587044">CONTACT US</a></li>
+        <li><a href="ourteam.html">OUR TEAM</a></li>
+      </ul>
+        </nav>
+
+        <!-- Mobile Bottom Navigation -->
+        <div class="mobile-nav">
+            <a href="../../index.html" class="mobile-nav__link" title="Home">
+                <i class="ri-home-4-line"></i>
+                <span>Home</span>
+            </a>
+            <a href="services.html" class="mobile-nav__link" title="Services">
+                <i class="ri-tools-line"></i>
+                <span>Services</span>
+            </a>
+            <a href="appointment.html" class="mobile-nav__link" title="Appointment">
+                <i class="ri-calendar-line"></i>
+                <span>Book</span>
+            </a>
+            <a href="ourteam.html" class="mobile-nav__link" title="Our Team">
+                <i class="ri-team-line"></i>
+                <span>Team</span>
+            </a>
+            <a href="#" class="mobile-nav__link" title="Contact">
+                <i class="ri-phone-line"></i>
+                <span>Contact</span>
+            </a>
+        </div>
+
+    <section class="services">
+        <h2>Our Veterinary Services</h2>
+        <p>Comprehensive animal healthcare solutions for pets and livestock</p>
+        
+        <div class="services__container">
+            <!-- <div class="service-card">
+                <img src="../../assets/vaccination.jpeg" alt="Vaccination Service" class="service-card__image">
+                <div class="service-card__content">
+                    <i class="ri-syringe-line"></i>
+                    <h3>Vaccination</h3>
+                    <p>Complete vaccination programs for pets and livestock to protect against common diseases and ensure optimal health.</p>
+                    <a href="https://wa.me/254726587044?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20Vaccination%20services." target="_blank" class="whatsapp-btn">
+                        <i class="ri-whatsapp-line"></i>
+                        Book Now
+                    </a>
+                </div>
+            </div> -->
+
+            <div class="service-card">
+                <img src="../surgery.jpeg" alt="Animal Surgery Service" class="service-card__image">
+                <div class="service-card__content">
+                    <i class="ri-surgical-mask-line"></i>
+                    <h3>Animal Surgery</h3>
+                    <p>Advanced surgical procedures by experienced veterinarians.</p>
+                    <a href="https://wa.me/254726587044?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20Animal Surgery%20services." target="_blank" class="whatsapp-btn">
+                        <i class="ri-whatsapp-line"></i>
+                        Book Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- <div class="service-card">
+                <img src="../../assets/deworming.jpeg" alt="Deworming Service" class="service-card__image">
+                <div class="service-card__content">
+                    <i class="ri-medicine-bottle-line"></i>
+                    <h3>Deworming</h3>
+                    <p>Regular deworming treatments to eliminate parasites and maintain your animal's overall health and wellness.</p>
+                    <a href="https://wa.me/254726587044?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20Deworming%20services." target="_blank" class="whatsapp-btn">
+                        <i class="ri-whatsapp-line"></i>
+                        Book Now
+                    </a>
+                </div>
+            </div> -->
+
+            <div class="service-card" id="disease-control">
+                <img src="../../assets/petgrooming.jpeg" alt="Pet Grooming Service" class="service-card__image">
+                <div class="service-card__content">
+                    <!-- <i class="ri-scissors-cut-line"></i> -->
+                    <h3>Vaccination</h3>
+                    <p>Professional grooming services including bathing, trimming, and nail care to keep your pets looking and feeling their best.</p>
+                    <a href="https://wa.me/254726587044?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20Pet%20Grooming%20services." target="_blank" class="whatsapp-btn">
+                        <i class="ri-whatsapp-line"></i>
+                        Book Now
+                    </a>
+                </div>
+            </div>
+
+            <div class="service-card" id="livestock-treatment">
+                <img src="../livestock treatment.jpeg" alt="Livestock Treatment &amp; Diagnotics  " class="service-card__image">
+                <div class="service-card__content">
+                    <i class="ri-livestock-line"></i>
+                    <h3>Livestock Treatment &amp; Diagnotics  </h3>
+                    <p>Specialized treatment and care for cattle, goats, sheep, and other livestock to maximize productivity and health.</p>
+                    <a href="https://wa.me/254726587044?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20Livestock%20Treatment%20services." target="_blank" class="whatsapp-btn">
+                        <i class="ri-whatsapp-line"></i>
+                        Book Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- <div class="service-card">
+                <img src="../../assets/checkup.jpeg" alt="General Checkup Service" class="service-card__image">
+                <div class="service-card__content">
+                    <i class="ri-stethoscope-line"></i>
+                    <h3>General Checkup</h3>
+                    <p>Thorough health examinations and consultations to diagnose conditions early and provide preventive care recommendations.</p>
+                    <a href="https://wa.me/254726587044?text=Hi%2C%20I%20would%20like%20to%20inquire%20about%20your%20General%20Checkup%20services." target="_blank" class="whatsapp-btn">
+                        <i class="ri-whatsapp-line"></i>
+                        Book Now
+                    </a>
+                </div>
+            </div> -->
+        </div>
+    </section>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="../../main.js"></script>
+</body>
+</html>
